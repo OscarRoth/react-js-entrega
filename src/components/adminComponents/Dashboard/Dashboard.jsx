@@ -1,12 +1,14 @@
 import { Link, useNavigate } from "react-router-dom";
 import "./Dashboard.css";
 import { useAuth } from "../../../context/AuthContext";
+import { SEO } from "../../SEO/SEO";
 
 export const Dashboard = () => {
   const { logout } = useAuth();
 
   return (
     <div className="dashboard">
+      <SEO title="Panel administrativo" />
       <header className="dashboard-header">
         <h2>Panel de administración</h2>
 

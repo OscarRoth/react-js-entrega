@@ -22,8 +22,20 @@ La aplicación utiliza Firebase como servicio de autenticación y almacenamiento
 - ImgBB
 - Git y GitHub
 - Netlify
+- React Bootstrap
+- Bootstrap
+- Styled Components
+- React Icons
+- React Helmet Async
 
 ## Funcionalidades
+
+- Paginación automática de cuatro productos por página.
+- Paginación integrada con el buscador dinámico.
+- Grilla responsive mediante React Bootstrap.
+- Estilos encapsulados mediante Styled Components.
+- Iconos de navegación mediante React Icons.
+- Títulos y metadatos dinámicos mediante React Helmet Async.
 
 ### Tienda pública
 
@@ -92,6 +104,7 @@ VITE_FIREBASE_STORAGE_BUCKET=
 VITE_FIREBASE_MESSAGING_SENDER_ID=
 VITE_FIREBASE_APP_ID=
 VITE_FIREBASE_MEASUREMENT_ID=
+VITE_IMGBB_API_KEY=tu_api_key
 ```
 
 Completar las variables con los valores correspondientes al proyecto de Firebase.

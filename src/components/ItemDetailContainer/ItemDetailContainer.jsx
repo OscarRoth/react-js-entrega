@@ -3,6 +3,7 @@ import { useParams } from "react-router-dom";
 import { ItemDetail } from "../ItemDetail/ItemDetail";
 import { getProductById } from "../../services/productsService";
 import { Spinner } from "../Spinner/Spinner";
+import { SEO } from "../SEO/SEO";
 
 export const ItemDetailContainer = () => {
   const { id } = useParams();
@@ -40,10 +41,13 @@ export const ItemDetailContainer = () => {
 
   return (
     <section>
+      <SEO title={itemDetail.name} description={itemDetail.description}
+        />
       <h1>Detalles del producto</h1>
       <div className="products-container">
         <ItemDetail item={itemDetail} />
       </div>
     </section>
+    
   );
 };

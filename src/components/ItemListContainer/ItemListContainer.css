@@ -1,37 +1,33 @@
-.product-search {
-    display: flex;
-    justify-content: center;
-    margin: 1.5rem auto;
-    padding: 0 1rem;
-}
-
-.product-search input {
-    width: 100%;
-    max-width: 500px;
-    padding: 0.9rem 1rem;
-    font-size: 1rem;
-    background: var(--card);
-    color: var(--text);
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    box-sizing: border-box;
-}
-
-.product-search input:focus {
-    outline: none;
-    border-color: var(--primary);
-}
-
 .no-products {
     text-align: center;
     padding: 2rem;
 }
 
-.product-search input {
-    color: #ffffff;
+/* ---------- PAGINACIÓN ---------- */
+
+.pagination-info {
+    text-align: center;
+    color: var(--text-secondary);
+    margin: 1.5rem 0 0.75rem;
 }
 
-.product-search input::placeholder {
-    color: #e2e8f0;
-    opacity: 1;
+.catalog-pagination {
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 2rem;
+
+    --bs-pagination-color: var(--text);
+    --bs-pagination-bg: var(--card);
+    --bs-pagination-border-color: var(--border);
+
+    --bs-pagination-hover-color: white;
+    --bs-pagination-hover-bg: var(--primary);
+
+    --bs-pagination-active-color: white;
+    --bs-pagination-active-bg: var(--primary);
+    --bs-pagination-active-border-color: var(--primary);
+
+    --bs-pagination-disabled-bg: var(--surface);
+    --bs-pagination-disabled-color: var(--text-secondary);
+    --bs-pagination-disabled-border-color: var(--border);
 }

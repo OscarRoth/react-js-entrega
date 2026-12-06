@@ -1,11 +1,13 @@
 import { Link, useParams } from "react-router-dom";
 import "./ProductSuccess.css";
+import { SEO } from "../SEO/SEO";
 
 export const ProductSuccess = () => {
   const { id } = useParams();
 
   return (
     <section className="success-page">
+      <SEO title="Producto cargado correctamente" />
       <div className="success-icon">✅</div>
 
       <h2>Producto cargado con exito</h2>

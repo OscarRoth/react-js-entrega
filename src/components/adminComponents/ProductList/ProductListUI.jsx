@@ -2,6 +2,7 @@
 import { Link } from "react-router-dom";
 import { DeleteProductModal } from "./DeleteProductModal";
 import { Spinner } from "../../Spinner/Spinner";
+import { SEO } from "../../SEO/SEO";
 
 export const ProductListUI = ({
   products,
@@ -15,6 +16,7 @@ export const ProductListUI = ({
 }) => {
   return (
     <section className="product-list-admin">
+      <SEO title="Gestionar productos" />
       <header className="product-list-header">
         <h2>Gestionar productos</h2>
 

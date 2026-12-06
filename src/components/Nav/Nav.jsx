@@ -1,4 +1,6 @@
+
 import { Link } from "react-router-dom";
+import { FiHome, FiShoppingCart } from "react-icons/fi";
 import "./Nav.css";
 import { useCart } from "../../context/CartContext";
 
@@ -10,12 +12,23 @@ export const Nav = () => {
     <nav>
       <ul className="nav-list">
         <li>
-          <Link to={"/"}>Home</Link>
+          <Link to="/" className="nav-icon-link">
+            <FiHome aria-hidden="true" />
+            Home
+          </Link>
         </li>
+
         <li>
-          <Link to={"/cart"}>
+          <Link to="/cart" className="nav-icon-link">
+            <FiShoppingCart aria-hidden="true" />
             Carrito
-            {totalItems > 0 && <span className="incart">{totalItems}</span>}          </Link>
+
+            {totalItems > 0 && (
+              <span className="incart">
+                {totalItems}
+              </span>
+            )}
+          </Link>
         </li>
       </ul>
     </nav>

@@ -3,6 +3,7 @@ import { Link, useNavigate } from "react-router-dom";
 import { useAuth } from "../../context/AuthContext";
 import "./Login.css";
 import { useState } from "react";
+import { SEO } from "../SEO/SEO";
 
 export const Login = () => {
   const { login } = useAuth();
@@ -45,6 +46,7 @@ export const Login = () => {
 
   return (
     <form onSubmit={handleSubmit} className="login-form">
+      <SEO title="Iniciar sesión" />
       <h2>Iniciar sesión</h2>
 
       <div className="form-group">

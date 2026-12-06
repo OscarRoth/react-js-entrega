@@ -1,5 +1,6 @@
 
 import { Link } from "react-router-dom";
+import { SEO } from "../../SEO/SEO";
 
 export const ProductFormUI = ({
   product,
@@ -12,6 +13,9 @@ export const ProductFormUI = ({
 }) => {
   return (
     <section>
+      <SEO
+        title={isEditing ? "Modificar producto" : "Agregar producto"}
+      />
       <form className="product-form" onSubmit={onSubmit}>
         <h2>
           {isEditing

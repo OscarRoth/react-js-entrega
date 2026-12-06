@@ -3,6 +3,7 @@ import { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { useAuth } from "../../context/AuthContext";
 import "../Login/Login.css";
+import { SEO } from "../SEO/SEO";
 
 export const Register = () => {
   const { register } = useAuth();
@@ -56,6 +57,7 @@ export const Register = () => {
 
   return (
     <form onSubmit={handleSubmit} className="login-form">
+      <SEO title="Crear cuenta" />
       <h2>Crear cuenta</h2>
 
       <div className="form-group">

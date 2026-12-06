@@ -31,3 +31,16 @@
   font-size: 0.75rem;
   font-weight: bold;
 }
+
+/* ---------- REACT ICONS ---------- */
+
+.nav-list .nav-icon-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.nav-icon-link svg {
+  font-size: 1.2rem;
+  flex-shrink: 0;
+}

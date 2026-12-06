@@ -6,3 +6,23 @@
   flex-wrap: wrap;
   gap: 2rem;
 }
+
+/* ---------- GRILLA BOOTSTRAP ---------- */
+
+.catalog-grid {
+  max-width: 1500px;
+  margin: 2rem auto;
+  padding: 0 1.5rem;
+}
+
+.catalog-product-link {
+  display: block;
+  height: 100%;
+  text-decoration: none;
+  color: inherit;
+}
+
+.catalog-grid .card {
+  width: 100%;
+  height: 100%;
+}
