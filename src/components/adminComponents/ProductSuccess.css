@@ -31,6 +31,7 @@
   color: var(--text-secondary);
   margin-bottom: 2rem;
 }
+
 .success-actions {
   display: flex;
   justify-content: center;
@@ -41,4 +42,34 @@
 .success-actions .btn {
   min-width: 200px;
   text-align: center;
+}
+
+/* ---------- RESPONSIVE MOBILE ---------- */
+
+@media (max-width: 768px) {
+  .success-page {
+    width: calc(100% - 2rem);
+    margin: 1rem auto;
+    padding: 1.25rem;
+    box-sizing: border-box;
+    overflow-wrap: anywhere;
+  }
+
+  .success-page h2 {
+    font-size: 1.5rem;
+  }
+
+  .success-actions {
+    flex-direction: column;
+    width: 100%;
+    gap: 1rem;
+    margin-top: 1rem;
+  }
+
+  .success-actions .btn {
+    min-width: 0;
+    width: 100%;
+    box-sizing: border-box;
+    white-space: normal;
+  }
 }

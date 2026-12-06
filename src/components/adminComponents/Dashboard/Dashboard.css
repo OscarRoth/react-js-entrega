@@ -114,3 +114,49 @@
   background: var(--card);
   border-color: var(--primary);
 }
+
+/* ---------- RESPONSIVE MOBILE ---------- */
+
+@media (max-width: 768px) {
+  .dashboard {
+    width: calc(100% - 2rem);
+    margin: 1rem auto;
+    padding: 1.25rem;
+    box-sizing: border-box;
+  }
+
+  .dashboard-header {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 1rem;
+  }
+
+  .dashboard-header h2 {
+    font-size: 1.5rem;
+    text-align: center;
+  }
+
+  .header-actions {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .header-actions .btn {
+    width: 100%;
+    box-sizing: border-box;
+    text-align: center;
+  }
+
+  .actions-grid {
+    flex-direction: column;
+  }
+
+  .action-card {
+    padding: 1rem;
+    min-width: 0;
+  }
+
+  .dashboard-help {
+    padding: 1rem;
+  }
+}
