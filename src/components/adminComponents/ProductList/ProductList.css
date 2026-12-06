@@ -1,0 +1,121 @@
+.product-list-admin {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.product-list-header {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.product-list-header h2 {
+    flex: 1;
+}
+
+.admin-products-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.admin-product {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: #fff;
+    color: #333;
+}
+
+.admin-product img {
+    width: 90px;
+    height: 90px;
+    object-fit: contain;
+}
+
+.admin-product-info {
+    flex: 1;
+}
+
+.admin-product-info h3 {
+    margin: 0 0 8px;
+}
+
+.admin-product-info p {
+    margin: 5px 0;
+}
+
+.admin-product-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+/* Modal de confirmación */
+
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    z-index: 1000;
+}
+
+.delete-modal {
+    background-color: #fff;
+    color: #333;
+    padding: 25px;
+    border-radius: 10px;
+    width: 100%;
+    max-width: 450px;
+    box-sizing: border-box;
+}
+
+.modal-actions {
+    display: flex;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+/* Adaptación a dispositivos móviles */
+
+@media (max-width: 600px) {
+    .product-list-header {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .admin-product {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .admin-product-actions {
+        justify-content: center;
+    }
+}
+
+/* Contraste de botones sobre fondos claros */
+
+.admin-product .btn-secondary,
+.delete-modal .btn-secondary {
+    color: #333;
+    background-color: #f0f0f0;
+}
+
+.admin-product .btn-secondary:hover,
+.delete-modal .btn-secondary:hover {
+    color: #222;
+    background-color: #ddd;
+}

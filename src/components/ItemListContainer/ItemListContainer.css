@@ -1,0 +1,37 @@
+.product-search {
+    display: flex;
+    justify-content: center;
+    margin: 1.5rem auto;
+    padding: 0 1rem;
+}
+
+.product-search input {
+    width: 100%;
+    max-width: 500px;
+    padding: 0.9rem 1rem;
+    font-size: 1rem;
+    background: var(--card);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+
+.product-search input:focus {
+    outline: none;
+    border-color: var(--primary);
+}
+
+.no-products {
+    text-align: center;
+    padding: 2rem;
+}
+
+.product-search input {
+    color: #ffffff;
+}
+
+.product-search input::placeholder {
+    color: #e2e8f0;
+    opacity: 1;
+}
